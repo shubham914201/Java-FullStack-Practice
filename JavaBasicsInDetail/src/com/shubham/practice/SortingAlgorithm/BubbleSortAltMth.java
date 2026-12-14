@@ -1,0 +1,28 @@
+package com.shubham.practice.SortingAlgorithm;
+
+import java.util.Arrays;
+
+public class BubbleSortAltMth {
+    public static void main(String[] args) {
+        int arr[]={};
+      System.out.println(Arrays.toString(bubbleSort(arr)));
+    }
+    static int[] bubbleSort(int arr[] ){
+        int n=arr.length;
+        for(int i=0;i<n;i++){
+              boolean swapped=false;
+            for(int j=1;j<n-i;j++){
+                if(arr[j]<arr[j-1]){  
+                int temp=arr[j];
+                arr[j]=arr[j-1];
+                arr[j-1]=temp;
+                swapped=true;
+                }
+            }
+            if(!swapped){
+                break;
+            }
+        }
+        return arr;
+    }
+}

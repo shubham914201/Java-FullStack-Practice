@@ -1,0 +1,15 @@
+package com.rc.main;
+
+import org.springframework.context.ApplicationContext;
+import org.springframework.context.annotation.AnnotationConfigApplicationContext;
+
+import com.rc.beans.Student;
+import com.rc.resources.SpringConfigFile;
+
+public class Main {
+      public static void main(String[] args) {
+		ApplicationContext context= new AnnotationConfigApplicationContext(SpringConfigFile.class);
+		Student s=context.getBean(Student.class);
+		   s.display();
+	}
+}

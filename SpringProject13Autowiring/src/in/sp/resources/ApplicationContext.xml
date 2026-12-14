@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+
+        <bean class="in.sp.beans.Address" id="addr1" autowire-candidate="false">
+               <property name="city" value="blr"></property>
+               <property name="houseNo" value="10"></property>
+               <property name="pinCode" value="102567"></property>
+        </bean>
+        
+        <bean class="in.sp.beans.Address" id="addr2" >
+               <property name="city" value="delhi"></property>
+               <property name="houseNo" value="11"></property>
+               <property name="pinCode" value="502567"></property>
+        </bean>
+        
+        
+        <bean class="in.sp.beans.Student" id="stdId" autowire="byType">
+               <property name="name" value="Shubham Kumar"></property>
+               <property name="rollNo" value="1234"></property>
+               
+        </bean>
+        
+
+</beans>
